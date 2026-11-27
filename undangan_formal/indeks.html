@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Formal Invitation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-left">
+            <div class="overlay"></div>
+
+            <div class="welcome-content">
+                <span class="small-title">EXCLUSIVE INVITATION</span>
+                <h1>Elegance<br>In Every<br>Occasion.</h1>
+                <div class="gold-line"></div>
+                <p>
+                    A prestigious invitation for a memorable
+                    corporate occasion.
+                </p>
+            </div>
+
+            <div class="left-footer">
+                EST. 2026 | FORMAL EVENT
+            </div>
+        </div>
+
+        <div class="login-right">
+
+            <div class="login-box">
+
+                <div class="logo">
+                    <span>EL</span>
+                </div>
+
+                <p class="subtitle">WELCOME TO</p>
+
+                <h2>Formal Invitation</h2>
+
+                <p class="description">
+                    Silakan masuk menggunakan akun Anda
+                    untuk mengakses undangan resmi.
+                </p>
+
+                <form id="loginForm" action="login.php" method="POST">
+
+                    <div class="input-group">
+                        <label for="username">USERNAME</label>
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            placeholder="Masukkan username"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">PASSWORD</label>
+
+                        <div class="password-box">
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Masukkan password"
+                                required
+                            >
+
+                            <span id="togglePassword">
+                                SHOW
+                            </span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="login-button">
+                        SIGN IN
+                    </button>
+
+                </form>
+
+                <div class="divider">
+                    <span>SECURE ACCESS</span>
+                </div>
+
+                <p class="footer-text">
+                    © 2026 Formal Invitation. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
